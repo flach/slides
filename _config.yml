@@ -5,7 +5,7 @@ website: "http://flach.github.io"
 #description: > # this means to ignore newlines until "baseurl:"
 baseurl: "/slides/" # the subpath of your site, e.g. /blog/
 author: Peter Flach
-affiliation: (University of Bristol)
+affiliation: University of Bristol
 footernote: Made with Reveal.js
 style: "pf"
 
@@ -16,4 +16,5 @@ exclude:
   - Obsidian/2023_dsai.md  
   - Obsidian/2024_porto.md
   - Obsidian/2025_recife_2.md
+  - Obsidian/2026_uct.md
   
